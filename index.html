@@ -1,0 +1,100 @@
+<!--
+  Materia: Taller de Programación Web
+  Integrante: Andy Miranda
+  Tema: Álbumes de Bandas - AlbumsForMe
+-->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AlbumsForMe - Descubre Álbumes Icónicos</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header>
+    <div class="header-content">
+      <h1>AlbumsForMe</h1>
+      <p class="subtitle">Descubre los álbumes más icónicos de la música</p>
+    </div>
+  </header>
+
+  <nav class="navbar">
+    <ul>
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#albumes">Álbumes</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <section id="inicio" class="section">
+      <h2>Bienvenido a AlbumsForMe</h2>
+      <img src="assets/img/musica1.jpg" alt="Vinilos y música" class="hero-image">
+      <p>
+        En AlbumsForMe celebramos la música a través de sus álbumes más memorables. Desde los clásicos
+        de Radiohead como OK Computer y In Rainbows, hasta los éxitos modernos de artistas como Sabrina Carpenter,
+        cada disco cuenta una historia única que merece ser descubierta y compartida.
+      </p>
+      <p>
+        Nuestra misión es conectar a los amantes de la música con álbumes que han marcado generaciones.
+        Explora nuestras reseñas, descubre nuevos artistas y comparte tus álbumes favoritos con nuestra comunidad.
+        ¡La música vive en cada track!
+      </p>
+      <a href="#albumes" class="btn">Explorar Álbumes</a>
+    </section>
+
+    <section id="albumes" class="section">
+      <h2>Álbumes Destacados</h2>
+      <div class="album-grid">
+        <div class="album-card">
+          <img src="assets/img/musica1.jpg" alt="OK Computer - Radiohead" class="album-cover">
+          <h3>OK Computer</h3>
+          <p class="artist">Radiohead (1997)</p>
+          <p>Una obra maestra que redefine el rock alternativo con sonidos experimentales y letras profundas.</p>
+        </div>
+        <div class="album-card">
+          <img src="assets/img/musica2.jpg" alt="Short n' Sweet - Sabrina Carpenter" class="album-cover">
+          <h3>Short n' Sweet</h3>
+          <p class="artist">Sabrina Carpenter (2024)</p>
+          <p>Pop fresco y pegajoso que conquistó al mundo con hits como Espresso y Please Please Please.</p>
+        </div>
+        <div class="album-card">
+          <img src="assets/img/musica3.jpg" alt="In Rainbows - Radiohead" class="album-cover">
+          <h3>In Rainbows</h3>
+          <p class="artist">Radiohead (2007)</p>
+          <p>Un álbum innovador que cambió la industria musical con su lanzamiento revolucionario.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="section">
+      <h2>Contáctanos</h2>
+      <p>¿Tienes algún álbum que quieras recomendar? ¡Escríbenos!</p>
+      <form class="contact-form" action="#" method="post">
+        <div class="form-group">
+          <label for="nombre">Nombre:</label>
+          <input type="text" id="nombre" name="nombre" placeholder="Tu nombre completo" required>
+        </div>
+        <div class="form-group">
+          <label for="correo">Correo electrónico:</label>
+          <input type="email" id="correo" name="correo" placeholder="tu@correo.com" required>
+        </div>
+        <div class="form-group">
+          <label for="mensaje">Mensaje:</label>
+          <textarea id="mensaje" name="mensaje" rows="5" placeholder="Cuéntanos sobre tu álbum favorito..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-submit">Enviar</button>
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>AlbumsForMe &copy; 2026 | Desarrollado por Andy Miranda</p>
+  </footer>
+
+</body>
+</html>
